@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qanda — Cell & Gene Therapy Consulting</title>
+    <meta name="description" content="AI-powered consulting for cell and gene therapy programs. Expert analysis, fast turnaround, rigorous citations.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #0C102A;
+            --navy-light: #1B1E4B;
+            --gold: #C8A25C;
+            --white: #FFFFFF;
+            --gray-50: #F8F9FA;
+            --gray-100: #F0F1F3;
+            --gray-400: #9CA3AF;
+            --gray-600: #6B7280;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--navy);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: var(--navy);
+            color: var(--white);
+            text-align: center;
+            padding: 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%; left: -50%;
+            width: 200%; height: 200%;
+            background: radial-gradient(circle at 30% 50%, rgba(27,30,75,0.8) 0%, transparent 50%),
+                        radial-gradient(circle at 70% 50%, rgba(200,162,92,0.05) 0%, transparent 40%);
+            pointer-events: none;
+        }
+
+        .hero-content { position: relative; z-index: 1; max-width: 800px; }
+        .logo { width: 80px; height: 80px; margin-bottom: 2rem; }
+        .hero h1 { font-size: 3.5rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 1rem; }
+        .hero .tagline { font-size: 1.35rem; font-weight: 400; color: var(--gold); margin-bottom: 2rem; line-height: 1.5; }
+        .hero .description { font-size: 1.1rem; color: var(--gray-400); max-width: 600px; margin: 0 auto 3rem; line-height: 1.7; }
+
+        .cta-button {
+            display: inline-block; padding: 0.9rem 2.5rem;
+            background: var(--gold); color: var(--navy);
+            text-decoration: none; font-weight: 600; font-size: 1rem;
+            border-radius: 6px; transition: all 0.2s;
+        }
+        .cta-button:hover { background: #d4af6a; transform: translateY(-1px); }
+
+        .services { padding: 6rem 2rem; background: var(--white); }
+        .container { max-width: 1000px; margin: 0 auto; }
+        .section-title { font-size: 2rem; font-weight: 700; text-align: center; margin-bottom: 1rem; }
+        .section-subtitle { text-align: center; color: var(--gray-600); font-size: 1.1rem; margin-bottom: 3.5rem; max-width: 600px; margin-left: auto; margin-right: auto; }
+
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+        .service-card { padding: 2rem; background: var(--gray-50); border-radius: 12px; border: 1px solid var(--gray-100); }
+        .service-card h3 { font-size: 1.15rem; font-weight: 600; margin-bottom: 0.75rem; }
+        .service-card p { color: var(--gray-600); font-size: 0.95rem; line-height: 1.6; }
+
+        .approach { padding: 6rem 2rem; background: var(--gray-50); }
+        .approach-items { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2.5rem; margin-top: 3rem; }
+        .approach-item { text-align: center; }
+        .approach-number {
+            display: inline-flex; align-items: center; justify-content: center;
+            width: 48px; height: 48px; background: var(--navy); color: var(--gold);
+            font-weight: 700; font-size: 1.2rem; border-radius: 50%; margin-bottom: 1rem;
+        }
+        .approach-item h3 { font-size: 1.1rem; font-weight: 600; margin-bottom: 0.5rem; }
+        .approach-item p { color: var(--gray-600); font-size: 0.95rem; }
+
+        .about { padding: 6rem 2rem; background: var(--white); }
+        .about-content { max-width: 700px; margin: 0 auto; text-align: center; }
+        .about-content p { color: var(--gray-600); font-size: 1.05rem; line-height: 1.7; margin-bottom: 1.5rem; }
+        .credentials { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; margin-top: 2rem; }
+        .credential { padding: 0.5rem 1.2rem; background: var(--gray-50); border-radius: 20px; font-size: 0.85rem; font-weight: 500; color: var(--navy-light); }
+
+        .contact { padding: 6rem 2rem; background: var(--navy); color: var(--white); text-align: center; }
+        .contact h2 { font-size: 2rem; margin-bottom: 1rem; }
+        .contact p { color: var(--gray-400); margin-bottom: 2rem; font-size: 1.1rem; }
+        .contact-email { color: var(--gold); font-size: 1.3rem; font-weight: 600; text-decoration: none; }
+        .contact-email:hover { text-decoration: underline; }
+
+        footer { padding: 2rem; background: var(--navy); border-top: 1px solid rgba(255,255,255,0.08); text-align: center; color: var(--gray-600); font-size: 0.85rem; }
+
+        @media (max-width: 640px) {
+            .hero h1 { font-size: 2.5rem; }
+            .hero .tagline { font-size: 1.15rem; }
+        }
+    </style>
+</head>
+<body>
+
+<section class="hero">
+    <div class="hero-content">
+        <img src="qanda-star.png" alt="Qanda" class="logo">
+        <h1>Qanda</h1>
+        <p class="tagline">Cell & Gene Therapy Consulting,<br>Accelerated by AI</p>
+        <p class="description">
+            Expert consulting for organizations building cell and gene therapy programs.
+            We combine deep domain expertise with AI to deliver rigorous analysis at unprecedented speed.
+        </p>
+        <a href="#contact" class="cta-button">Get in Touch</a>
+    </div>
+</section>
+
+<section class="services">
+    <div class="container">
+        <h2 class="section-title">Services</h2>
+        <p class="section-subtitle">End-to-end consulting for cell therapy program development, from readiness assessment to clinical implementation.</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Manufacturing Readiness</h3>
+                <p>Facility assessments, gap analyses, and implementation roadmaps for point-of-care and centralized CAR-T manufacturing programs.</p>
+            </div>
+            <div class="service-card">
+                <h3>Regulatory & Clinical Strategy</h3>
+                <p>Clinical development roadmaps, IND preparation guidance, and strategic analysis for novel cell therapy programs.</p>
+            </div>
+            <div class="service-card">
+                <h3>Quality & Operations</h3>
+                <p>SOP frameworks, quality management systems, and operational workflows tailored to your manufacturing platform and regulatory environment.</p>
+            </div>
+            <div class="service-card">
+                <h3>Training & Implementation</h3>
+                <p>Onsite assessments, hands-on training programs, and ongoing consultation to support your team from setup through first patient treated.</p>
+            </div>
+            <div class="service-card">
+                <h3>Data & Informatics</h3>
+                <p>Electronic data capture design, clinical trial data workflows, and informatics strategy for cell therapy operations.</p>
+            </div>
+            <div class="service-card">
+                <h3>Strategic Analysis</h3>
+                <p>AI-augmented literature reviews, competitive landscape analyses, and evidence-based reports with rigorous citations — delivered in days, not weeks.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="approach">
+    <div class="container">
+        <h2 class="section-title">Our Approach</h2>
+        <p class="section-subtitle">Deep expertise meets modern tooling.</p>
+        <div class="approach-items">
+            <div class="approach-item">
+                <div class="approach-number">1</div>
+                <h3>Understand</h3>
+                <p>We start with your specific context — your platform, team, regulatory environment, and goals.</p>
+            </div>
+            <div class="approach-item">
+                <div class="approach-number">2</div>
+                <h3>Analyze</h3>
+                <p>AI-augmented analysis combined with real-world cell therapy manufacturing and clinical trial experience.</p>
+            </div>
+            <div class="approach-item">
+                <div class="approach-number">3</div>
+                <h3>Deliver</h3>
+                <p>Actionable, prioritized recommendations. No filler — just what you need to move forward.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="about">
+    <div class="container">
+        <div class="about-content">
+            <h2 class="section-title">About</h2>
+            <p>
+                Qanda was founded by Dr. Stephan Kadauke, a physician-scientist and cell therapy leader with
+                extensive experience in CAR-T manufacturing, clinical operations, and health informatics.
+            </p>
+            <p>
+                Based in Philadelphia, Qanda serves cell therapy programs globally — from established academic
+                medical centers to emerging programs building their first manufacturing capabilities.
+            </p>
+            <div class="credentials">
+                <span class="credential">MD/PhD — University of Pennsylvania</span>
+                <span class="credential">Columbia University (Biochemistry)</span>
+                <span class="credential">30+ Clinical Trials</span>
+                <span class="credential">CAR-T Manufacturing</span>
+                <span class="credential">CliniMACS Prodigy</span>
+                <span class="credential">Health Informatics</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <div class="container">
+        <h2>Let's Talk</h2>
+        <p>Whether you're planning your first CAR-T program or optimizing an existing one,<br>we'd welcome the conversation.</p>
+        <a href="mailto:stephan@qanda-ai.com" class="contact-email">stephan@qanda-ai.com</a>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Qanda LLC. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
