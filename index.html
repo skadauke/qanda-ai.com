@@ -3,107 +3,100 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Qanda — Cell & Gene Therapy Consulting</title>
-    <meta name="description" content="AI-powered consulting for cell and gene therapy programs. Expert analysis, fast turnaround, rigorous citations.">
+    <title>Qanda — Cell &amp; Gene Therapy Consulting</title>
+    <meta name="description" content="Expert CAR-T and cell therapy consulting. Manufacturing readiness, regulatory strategy, clinical implementation, and AI-powered analysis for gene therapy programs worldwide.">
+    <meta name="keywords" content="CAR-T consulting, cell therapy consulting, gene therapy consulting, CAR-T manufacturing, CliniMACS Prodigy, point-of-care CAR-T, cell therapy regulatory strategy, IND preparation, GMP manufacturing, FACT accreditation">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <style>
         :root {
             --navy: #0C102A;
             --navy-light: #1B1E4B;
             --gold: #C8A25C;
+            --gold-light: #E2C07A;
             --white: #FFFFFF;
             --gray-50: #F8F9FA;
-            --gray-100: #F0F1F3;
+            --gray-100: #EDEEF2;
             --gray-400: #9CA3AF;
-            --gray-600: #6B7280;
+            --gray-500: #6B7280;
+            --gray-600: #4B5563;
         }
-
         * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; color: var(--navy); line-height: 1.6; -webkit-font-smoothing: antialiased; }
 
-        body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-            color: var(--navy);
-            line-height: 1.6;
-            -webkit-font-smoothing: antialiased;
-        }
+        /* HERO */
+        .hero { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; background: var(--navy); color: var(--white); text-align: center; padding: 2rem; position: relative; overflow: hidden; }
+        .hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 80% 60% at 20% 60%, rgba(200,162,92,0.06) 0%, transparent 60%), radial-gradient(ellipse 60% 80% at 80% 40%, rgba(27,30,75,0.9) 0%, transparent 60%); pointer-events: none; }
+        .hero::after { content: ''; position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px); background-size: 60px 60px; pointer-events: none; }
+        .hero-content { position: relative; z-index: 1; max-width: 780px; }
+        .logo { width: 90px; height: 90px; margin-bottom: 1.75rem; filter: drop-shadow(0 4px 24px rgba(200,162,92,0.25)); }
+        .hero h1 { font-family: 'Montserrat', sans-serif; font-size: 5rem; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 0.75rem; background: linear-gradient(135deg, #ffffff 30%, var(--gold-light) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .hero .tagline { font-family: 'Montserrat', sans-serif; font-weight: 600; color: var(--gold); margin-bottom: 1.5rem; text-transform: uppercase; font-size: 0.9rem; letter-spacing: 0.14em; }
+        .hero .description { font-size: 1.15rem; color: rgba(255,255,255,0.65); max-width: 580px; margin: 0 auto 2.5rem; line-height: 1.75; }
+        .cta-group { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+        .cta-button { display: inline-block; padding: 0.85rem 2.25rem; background: var(--gold); color: var(--navy); text-decoration: none; font-weight: 700; font-size: 0.95rem; border-radius: 8px; transition: all 0.2s; }
+        .cta-button:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(200,162,92,0.35); }
+        .cta-secondary { display: inline-block; padding: 0.85rem 2.25rem; background: transparent; color: rgba(255,255,255,0.8); text-decoration: none; font-weight: 600; font-size: 0.95rem; border-radius: 8px; border: 1px solid rgba(255,255,255,0.2); transition: all 0.2s; }
+        .cta-secondary:hover { background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.4); }
 
-        .hero {
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            background: var(--navy);
-            color: var(--white);
-            text-align: center;
-            padding: 2rem;
-            position: relative;
-            overflow: hidden;
-        }
+        /* STATS */
+        .stats { background: var(--gold); padding: 1.5rem 2rem; }
+        .stats-inner { max-width: 900px; margin: 0 auto; display: flex; justify-content: space-around; flex-wrap: wrap; gap: 1.5rem; }
+        .stat { text-align: center; }
+        .stat-number { font-family: 'Montserrat', sans-serif; font-size: 1.75rem; font-weight: 800; color: var(--navy); display: block; }
+        .stat-label { font-size: 0.78rem; font-weight: 600; color: var(--navy-light); text-transform: uppercase; letter-spacing: 0.06em; }
 
-        .hero::before {
-            content: '';
-            position: absolute;
-            top: -50%; left: -50%;
-            width: 200%; height: 200%;
-            background: radial-gradient(circle at 30% 50%, rgba(27,30,75,0.8) 0%, transparent 50%),
-                        radial-gradient(circle at 70% 50%, rgba(200,162,92,0.05) 0%, transparent 40%);
-            pointer-events: none;
-        }
+        /* SHARED */
+        .container { max-width: 1040px; margin: 0 auto; }
+        .section-eyebrow { text-align: center; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.75rem; }
+        .section-title { font-family: 'Montserrat', sans-serif; font-size: 2.25rem; font-weight: 800; text-align: center; margin-bottom: 1rem; color: var(--navy); }
+        .section-subtitle { text-align: center; color: var(--gray-500); font-size: 1.05rem; margin-bottom: 3.5rem; max-width: 580px; margin-left: auto; margin-right: auto; }
 
-        .hero-content { position: relative; z-index: 1; max-width: 800px; }
-        .logo { width: 80px; height: 80px; margin-bottom: 2rem; }
-        .hero h1 { font-size: 3.5rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 1rem; }
-        .hero .tagline { font-size: 1.35rem; font-weight: 400; color: var(--gold); margin-bottom: 2rem; line-height: 1.5; }
-        .hero .description { font-size: 1.1rem; color: var(--gray-400); max-width: 600px; margin: 0 auto 3rem; line-height: 1.7; }
-
-        .cta-button {
-            display: inline-block; padding: 0.9rem 2.5rem;
-            background: var(--gold); color: var(--navy);
-            text-decoration: none; font-weight: 600; font-size: 1rem;
-            border-radius: 6px; transition: all 0.2s;
-        }
-        .cta-button:hover { background: #d4af6a; transform: translateY(-1px); }
-
+        /* SERVICES */
         .services { padding: 6rem 2rem; background: var(--white); }
-        .container { max-width: 1000px; margin: 0 auto; }
-        .section-title { font-size: 2rem; font-weight: 700; text-align: center; margin-bottom: 1rem; }
-        .section-subtitle { text-align: center; color: var(--gray-600); font-size: 1.1rem; margin-bottom: 3.5rem; max-width: 600px; margin-left: auto; margin-right: auto; }
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.5rem; }
+        .service-card { padding: 2rem; background: var(--gray-50); border-radius: 16px; border: 1px solid var(--gray-100); transition: all 0.2s; position: relative; overflow: hidden; }
+        .service-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--navy), var(--gold)); opacity: 0; transition: opacity 0.2s; }
+        .service-card:hover { transform: translateY(-3px); box-shadow: 0 12px 36px rgba(12,16,42,0.08); border-color: transparent; }
+        .service-card:hover::before { opacity: 1; }
+        .service-icon { font-size: 1.75rem; margin-bottom: 1rem; display: block; }
+        .service-card h3 { font-family: 'Montserrat', sans-serif; font-size: 1.05rem; font-weight: 700; margin-bottom: 0.6rem; color: var(--navy); }
+        .service-card p { color: var(--gray-500); font-size: 0.92rem; line-height: 1.65; }
 
-        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
-        .service-card { padding: 2rem; background: var(--gray-50); border-radius: 12px; border: 1px solid var(--gray-100); }
-        .service-card h3 { font-size: 1.15rem; font-weight: 600; margin-bottom: 0.75rem; }
-        .service-card p { color: var(--gray-600); font-size: 0.95rem; line-height: 1.6; }
+        /* APPROACH */
+        .approach { padding: 6rem 2rem; background: var(--navy); color: var(--white); }
+        .approach .section-title { color: var(--white); }
+        .approach .section-subtitle { color: rgba(255,255,255,0.55); }
+        .approach .section-eyebrow { color: var(--gold); }
+        .approach-items { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem; margin-top: 3rem; }
+        .approach-item { text-align: center; padding: 2rem 1.5rem; background: rgba(255,255,255,0.04); border-radius: 16px; border: 1px solid rgba(255,255,255,0.08); }
+        .approach-number { display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 52px; background: var(--gold); color: var(--navy); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.25rem; border-radius: 50%; margin-bottom: 1.25rem; }
+        .approach-item h3 { font-family: 'Montserrat', sans-serif; font-size: 1.1rem; font-weight: 700; margin-bottom: 0.6rem; color: var(--white); }
+        .approach-item p { color: rgba(255,255,255,0.55); font-size: 0.95rem; }
 
-        .approach { padding: 6rem 2rem; background: var(--gray-50); }
-        .approach-items { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2.5rem; margin-top: 3rem; }
-        .approach-item { text-align: center; }
-        .approach-number {
-            display: inline-flex; align-items: center; justify-content: center;
-            width: 48px; height: 48px; background: var(--navy); color: var(--gold);
-            font-weight: 700; font-size: 1.2rem; border-radius: 50%; margin-bottom: 1rem;
-        }
-        .approach-item h3 { font-size: 1.1rem; font-weight: 600; margin-bottom: 0.5rem; }
-        .approach-item p { color: var(--gray-600); font-size: 0.95rem; }
+        /* ABOUT */
+        .about { padding: 6rem 2rem; background: var(--gray-50); }
+        .about-content { max-width: 720px; margin: 0 auto; text-align: center; }
+        .about-content p { color: var(--gray-600); font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.5rem; }
+        .keywords { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin-top: 2.5rem; }
+        .keyword { padding: 0.45rem 1.1rem; background: var(--white); border-radius: 24px; font-size: 0.85rem; font-weight: 600; color: var(--navy-light); border: 1px solid var(--gray-100); box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
 
-        .about { padding: 6rem 2rem; background: var(--white); }
-        .about-content { max-width: 700px; margin: 0 auto; text-align: center; }
-        .about-content p { color: var(--gray-600); font-size: 1.05rem; line-height: 1.7; margin-bottom: 1.5rem; }
-        .credentials { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; margin-top: 2rem; }
-        .credential { padding: 0.5rem 1.2rem; background: var(--gray-50); border-radius: 20px; font-size: 0.85rem; font-weight: 500; color: var(--navy-light); }
+        /* CONTACT */
+        .contact { padding: 7rem 2rem; background: var(--white); text-align: center; position: relative; overflow: hidden; }
+        .contact::before { content: ''; position: absolute; top: -100px; left: 50%; transform: translateX(-50%); width: 600px; height: 600px; background: radial-gradient(circle, rgba(200,162,92,0.06) 0%, transparent 70%); pointer-events: none; }
+        .contact-inner { position: relative; z-index: 1; }
+        .contact h2 { font-family: 'Montserrat', sans-serif; font-size: 2.5rem; font-weight: 800; color: var(--navy); margin-bottom: 1.25rem; }
+        .contact p { color: var(--gray-500); margin-bottom: 2.5rem; font-size: 1.1rem; max-width: 480px; margin-left: auto; margin-right: auto; }
+        .contact-email { display: inline-block; color: var(--navy); font-family: 'Montserrat', sans-serif; font-size: 1.2rem; font-weight: 700; text-decoration: none; padding: 1rem 2.5rem; border: 2px solid var(--gold); border-radius: 8px; transition: all 0.2s; }
+        .contact-email:hover { background: var(--gold); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(200,162,92,0.3); }
 
-        .contact { padding: 6rem 2rem; background: var(--navy); color: var(--white); text-align: center; }
-        .contact h2 { font-size: 2rem; margin-bottom: 1rem; }
-        .contact p { color: var(--gray-400); margin-bottom: 2rem; font-size: 1.1rem; }
-        .contact-email { color: var(--gold); font-size: 1.3rem; font-weight: 600; text-decoration: none; }
-        .contact-email:hover { text-decoration: underline; }
-
-        footer { padding: 2rem; background: var(--navy); border-top: 1px solid rgba(255,255,255,0.08); text-align: center; color: var(--gray-600); font-size: 0.85rem; }
+        /* FOOTER */
+        footer { padding: 1.75rem 2rem; background: var(--navy); text-align: center; color: rgba(255,255,255,0.3); font-size: 0.82rem; }
 
         @media (max-width: 640px) {
-            .hero h1 { font-size: 2.5rem; }
-            .hero .tagline { font-size: 1.15rem; }
+            .hero h1 { font-size: 3.5rem; }
+            .section-title { font-size: 1.75rem; }
+            .contact h2 { font-size: 1.85rem; }
         }
     </style>
 </head>
@@ -111,45 +104,61 @@
 
 <section class="hero">
     <div class="hero-content">
-        <img src="qanda-star.png" alt="Qanda" class="logo">
+        <img src="qanda-star-reversed.png" alt="Qanda" class="logo">
         <h1>Qanda</h1>
-        <p class="tagline">Cell & Gene Therapy Consulting,<br>Accelerated by AI</p>
-        <p class="description">
-            Expert consulting for organizations building cell and gene therapy programs.
-            We combine deep domain expertise with AI to deliver rigorous analysis at unprecedented speed.
-        </p>
-        <a href="#contact" class="cta-button">Get in Touch</a>
+        <p class="tagline">Cell &amp; Gene Therapy Consulting &middot; Accelerated by AI</p>
+        <p class="description">Expert consulting for organizations building cell and gene therapy programs. Deep domain expertise combined with AI to deliver rigorous analysis at unprecedented speed.</p>
+        <div class="cta-group">
+            <a href="#contact" class="cta-button">Get in Touch</a>
+            <a href="#services" class="cta-secondary">Our Services</a>
+        </div>
     </div>
 </section>
 
-<section class="services">
+<div class="stats">
+    <div class="stats-inner">
+        <div class="stat"><span class="stat-number">30+</span><span class="stat-label">Clinical Trials</span></div>
+        <div class="stat"><span class="stat-number">3</span><span class="stat-label">Continents Served</span></div>
+        <div class="stat"><span class="stat-number">75%+</span><span class="stat-label">Time Savings via AI</span></div>
+        <div class="stat"><span class="stat-number">Days</span><span class="stat-label">Not Weeks, to Deliver</span></div>
+    </div>
+</div>
+
+<section class="services" id="services">
     <div class="container">
-        <h2 class="section-title">Services</h2>
-        <p class="section-subtitle">End-to-end consulting for cell therapy program development, from readiness assessment to clinical implementation.</p>
+        <p class="section-eyebrow">What We Do</p>
+        <h2 class="section-title">Cell &amp; Gene Therapy Consulting Services</h2>
+        <p class="section-subtitle">From initial readiness assessment to first patient treated — we support every stage of your CAR-T or gene therapy program.</p>
         <div class="services-grid">
             <div class="service-card">
-                <h3>Manufacturing Readiness</h3>
-                <p>Facility assessments, gap analyses, and implementation roadmaps for point-of-care and centralized CAR-T manufacturing programs.</p>
+                <span class="service-icon">🏭</span>
+                <h3>CAR-T Manufacturing Readiness</h3>
+                <p>Facility gap assessments, GMP compliance review, and implementation roadmaps for point-of-care and centralized CAR-T programs including CliniMACS Prodigy.</p>
             </div>
             <div class="service-card">
-                <h3>Regulatory & Clinical Strategy</h3>
-                <p>Clinical development roadmaps, IND preparation guidance, and strategic analysis for novel cell therapy programs.</p>
+                <span class="service-icon">📋</span>
+                <h3>Regulatory &amp; Clinical Strategy</h3>
+                <p>IND preparation guidance, clinical development roadmaps, and regulatory strategy for novel CAR-T, TCR-T, and gene-edited cell therapy programs.</p>
             </div>
             <div class="service-card">
-                <h3>Quality & Operations</h3>
-                <p>SOP frameworks, quality management systems, and operational workflows tailored to your manufacturing platform and regulatory environment.</p>
+                <span class="service-icon">✅</span>
+                <h3>Quality &amp; GMP Operations</h3>
+                <p>SOP development, quality management system design, and CAPA frameworks tailored to your manufacturing platform and regulatory jurisdiction.</p>
             </div>
             <div class="service-card">
-                <h3>Training & Implementation</h3>
-                <p>Onsite assessments, hands-on training programs, and ongoing consultation to support your team from setup through first patient treated.</p>
+                <span class="service-icon">🎓</span>
+                <h3>Training &amp; Onsite Implementation</h3>
+                <p>Hands-on onsite training, staff capacity building, and implementation support from pre-clinical planning through first patient infusion.</p>
             </div>
             <div class="service-card">
-                <h3>Data & Informatics</h3>
-                <p>Electronic data capture design, clinical trial data workflows, and informatics strategy for cell therapy operations.</p>
+                <span class="service-icon">💻</span>
+                <h3>Clinical Data &amp; Informatics</h3>
+                <p>REDCap EDC design, clinical trial data workflows, and informatics strategy built for the complexity of cell therapy operations and long-term follow-up.</p>
             </div>
             <div class="service-card">
-                <h3>Strategic Analysis</h3>
-                <p>AI-augmented literature reviews, competitive landscape analyses, and evidence-based reports with rigorous citations — delivered in days, not weeks.</p>
+                <span class="service-icon">🔬</span>
+                <h3>AI-Powered Strategic Analysis</h3>
+                <p>Comprehensive literature reviews, competitive landscape analyses, and evidence-based reports with rigorous citations — delivered in days, not weeks.</p>
             </div>
         </div>
     </div>
@@ -157,23 +166,24 @@
 
 <section class="approach">
     <div class="container">
+        <p class="section-eyebrow">How We Work</p>
         <h2 class="section-title">Our Approach</h2>
-        <p class="section-subtitle">Deep expertise meets modern tooling.</p>
+        <p class="section-subtitle">Expert knowledge meets modern AI tooling for faster, more rigorous consulting.</p>
         <div class="approach-items">
             <div class="approach-item">
                 <div class="approach-number">1</div>
                 <h3>Understand</h3>
-                <p>We start with your specific context — your platform, team, regulatory environment, and goals.</p>
+                <p>We start with your specific context — platform, team, regulatory environment, and strategic goals.</p>
             </div>
             <div class="approach-item">
                 <div class="approach-number">2</div>
                 <h3>Analyze</h3>
-                <p>AI-augmented analysis combined with real-world cell therapy manufacturing and clinical trial experience.</p>
+                <p>AI-augmented analysis grounded in real-world cell therapy manufacturing, clinical trials, and regulatory experience.</p>
             </div>
             <div class="approach-item">
                 <div class="approach-number">3</div>
                 <h3>Deliver</h3>
-                <p>Actionable, prioritized recommendations. No filler — just what you need to move forward.</p>
+                <p>Actionable, prioritized recommendations — rigorously cited, practically framed, and ready to act on.</p>
             </div>
         </div>
     </div>
@@ -182,37 +192,41 @@
 <section class="about">
     <div class="container">
         <div class="about-content">
-            <h2 class="section-title">About</h2>
-            <p>
-                Qanda was founded by Dr. Stephan Kadauke, a physician-scientist and cell therapy leader with
-                extensive experience in CAR-T manufacturing, clinical operations, and health informatics.
-            </p>
-            <p>
-                Based in Philadelphia, Qanda serves cell therapy programs globally — from established academic
-                medical centers to emerging programs building their first manufacturing capabilities.
-            </p>
-            <div class="credentials">
-                <span class="credential">MD/PhD — University of Pennsylvania</span>
-                <span class="credential">Columbia University (Biochemistry)</span>
-                <span class="credential">30+ Clinical Trials</span>
-                <span class="credential">CAR-T Manufacturing</span>
-                <span class="credential">CliniMACS Prodigy</span>
-                <span class="credential">Health Informatics</span>
+            <p class="section-eyebrow">About Qanda</p>
+            <h2 class="section-title">Built by a Cell Therapy Practitioner</h2>
+            <p>Qanda was founded by Dr. Stephan Kadauke, physician-scientist and Associate Director of the Cell Based Therapy Laboratory at Children's Hospital of Philadelphia — one of the world's leading CAR-T programs.</p>
+            <p>With deep operational experience across manufacturing, clinical trials, and health informatics, Qanda brings CHOP-caliber expertise to programs worldwide — from established academic medical centers to emerging programs building their first CAR-T capability.</p>
+            <div class="keywords">
+                <span class="keyword">CAR-T Cell Therapy</span>
+                <span class="keyword">Point-of-Care Manufacturing</span>
+                <span class="keyword">CliniMACS Prodigy</span>
+                <span class="keyword">GMP Compliance</span>
+                <span class="keyword">IND Preparation</span>
+                <span class="keyword">FACT Accreditation</span>
+                <span class="keyword">Lentiviral Vector</span>
+                <span class="keyword">CD19 CAR-T</span>
+                <span class="keyword">Gene-Edited Cell Therapy</span>
+                <span class="keyword">Cell Therapy SOP</span>
+                <span class="keyword">Autoimmune Disease</span>
+                <span class="keyword">Clinical Trial Operations</span>
+                <span class="keyword">REDCap EDC</span>
+                <span class="keyword">Apheresis</span>
             </div>
         </div>
     </div>
 </section>
 
 <section class="contact" id="contact">
-    <div class="container">
-        <h2>Let's Talk</h2>
-        <p>Whether you're planning your first CAR-T program or optimizing an existing one,<br>we'd welcome the conversation.</p>
+    <div class="contact-inner">
+        <p class="section-eyebrow">Get in Touch</p>
+        <h2>Ready to Talk?</h2>
+        <p>Whether you're planning your first CAR-T program or optimizing an existing one, we'd welcome the conversation.</p>
         <a href="mailto:stephan@qanda-ai.com" class="contact-email">stephan@qanda-ai.com</a>
     </div>
 </section>
 
 <footer>
-    <p>&copy; 2026 Qanda LLC. All rights reserved.</p>
+    <p>&copy; 2026 Qanda LLC &nbsp;&middot;&nbsp; Philadelphia, PA &nbsp;&middot;&nbsp; Cell &amp; Gene Therapy Consulting</p>
 </footer>
 
 </body>
