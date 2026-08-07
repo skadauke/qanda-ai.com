@@ -78,6 +78,14 @@
         .approach-item h3 { font-family: 'Montserrat', sans-serif; font-size: 1.1rem; font-weight: 700; margin-bottom: 0.6rem; color: var(--white); }
         .approach-item p { color: rgba(255,255,255,0.55); font-size: 0.95rem; }
 
+        /* COMMITMENTS */
+        .commitments { padding: 6rem 2rem; background: var(--white); }
+        .commitment-items { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; margin-top: 3rem; }
+        .commitment-item { text-align: center; padding: 2rem 1.5rem; background: var(--gray-50); border-radius: 16px; border: 1px solid var(--gray-100); }
+        .commitment-number { display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 52px; background: var(--gold); color: var(--navy); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.25rem; border-radius: 50%; margin-bottom: 1.25rem; }
+        .commitment-item h3 { font-family: 'Montserrat', sans-serif; font-size: 1.1rem; font-weight: 700; margin-bottom: 0.6rem; color: var(--navy); }
+        .commitment-item p { color: var(--gray-500); font-size: 0.95rem; line-height: 1.65; }
+
         /* ABOUT */
         .about { padding: 6rem 2rem; background: var(--gray-50); }
         .about-content { max-width: 720px; margin: 0 auto; text-align: center; }
@@ -101,6 +109,7 @@
             .hero h1 { font-size: 3.5rem; }
             .section-title { font-size: 1.75rem; }
             .contact h2 { font-size: 1.85rem; }
+            .commitment-items { grid-template-columns: 1fr; }
         }
     </style>
 </head>
@@ -188,6 +197,36 @@
                 <div class="approach-number">3</div>
                 <h3>Deliver</h3>
                 <p>Actionable, prioritized recommendations — rigorously cited, practically framed, and ready to act on.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="commitments">
+    <div class="container">
+        <p class="section-eyebrow">Ethics and Independence</p>
+        <h2 class="section-title">Our Commitments</h2>
+        <p class="section-subtitle">Four rules we hold to on every engagement, in writing, before the first invoice.</p>
+        <div class="commitment-items">
+            <div class="commitment-item">
+                <div class="commitment-number">1</div>
+                <h3>Your Material Is Not Training Data</h3>
+                <p>Every AI service we use runs with model training turned off, and we never reuse one client's confidential information to serve another. We delete our copies of your material when the engagement closes.</p>
+            </div>
+            <div class="commitment-item">
+                <div class="commitment-number">2</div>
+                <h3>AI Drafts, People Verify</h3>
+                <p>Every deliverable is checked line by line by the consultant who signs it. Claims carry citations, and regulatory sources carry the date they were retrieved.</p>
+            </div>
+            <div class="commitment-item">
+                <div class="commitment-number">3</div>
+                <h3>Conflicts Disclosed Up Front</h3>
+                <p>Every engagement is reviewed for conflicts of interest against our clinical and academic commitments before work begins.</p>
+            </div>
+            <div class="commitment-item">
+                <div class="commitment-number">4</div>
+                <h3>Findings Are Not for Sale</h3>
+                <p>An assessment that concludes you should not proceed says exactly that. What we recommend is never a function of what we would like to sell you next.</p>
             </div>
         </div>
     </div>
